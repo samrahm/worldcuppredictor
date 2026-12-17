@@ -6,3 +6,6 @@ data/raw/*
 data/processed/*
 !data/**/.gitkeep
 ml/models/*.joblib
+# Added by ggshield
+.cache_ggshield
+.env
